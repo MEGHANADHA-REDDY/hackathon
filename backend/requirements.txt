@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+transformers
+groq
+pydantic
+diffusers
+accelerate
+torch
+pillow
+

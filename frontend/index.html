@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BizForge – AI Branding Suite</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body class="theme-dark">
+  <header class="navbar">
+    <div class="navbar-left">
+      <div class="logo-text">BizForge</div>
+    </div>
+    <nav class="navbar-center">
+      <a href="#features">Features</a>
+      <a href="#why">Why BizForge?</a>
+      <a href="branding.html">Branding Suite</a>
+    </nav>
+    <div class="navbar-right">
+      <select id="language-select" class="language-select">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+      <button id="theme-toggle" class="theme-toggle">☾</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Forge your brand in minutes, not months.</h1>
+        <p>
+          BizForge is a generative AI studio that crafts brand names, logos, marketing
+          content, and design systems for startups, creators, and small businesses.
+        </p>
+        <div class="hero-actions">
+          <a href="branding.html" class="btn-primary">🚀 Get Started</a>
+          <a href="#features" class="btn-secondary">✨ Explore features</a>
+        </div>
+        <div class="hero-meta">
+          Powered by IBM Granite, Groq LLaMA-3.3-70B, and SDXL.
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="floating-card">
+          <h3>Live Brand Canvas</h3>
+          <p>Names • Logos • Colors • Copy – generated in one place.</p>
+        </div>
+        <div class="floating-orb orb-1"></div>
+        <div class="floating-orb orb-2"></div>
+      </div>
+    </section>
+
+    <section id="features" class="features-grid">
+      <article class="feature-card">
+        <h3>Brand Names</h3>
+        <p>Generate 10+ memorable, domain‑ready brand names tailored to your industry.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Logo Generator</h3>
+        <p>Create SDXL‑ready logo prompts and visual directions in seconds.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Marketing Content</h3>
+        <p>Product descriptions, ad copy, and social posts tuned to your tone of voice.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Design System</h3>
+        <p>Color palettes, typography, and visual guidelines for consistent branding.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Review Analyzer</h3>
+        <p>Understand sentiment and instantly rewrite reviews in a professional tone.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Branding Chat</h3>
+        <p>Ask BizForge anything about positioning, messaging, or brand strategy.</p>
+      </article>
+    </section>
+
+    <section id="why" class="info-section">
+      <h2>Why Choose BizForge?</h2>
+      <div class="info-grid">
+        <div class="info-tile">
+          <h4>AI‑powered, human‑grade</h4>
+          <p>Outputs tuned for real founders, marketers, and creators – not just demos.</p>
+        </div>
+        <div class="info-tile">
+          <h4>Instant results</h4>
+          <p>From zero to a complete brand starter‑kit in under 10 minutes.</p>
+        </div>
+        <div class="info-tile">
+          <h4>Built for experiments</h4>
+          <p>Test taglines, messages, and visual directions with rapid iterations.</p>
+        </div>
+        <div class="info-tile">
+          <h4>Lightweight &amp; hackathon‑ready</h4>
+          <p>Simple FastAPI backend and static frontend you can deploy anywhere.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 BizForge. Built with IBM Granite, Groq AI, and SDXL.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
+

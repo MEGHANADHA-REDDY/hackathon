@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BizForge – Branding Workspace</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body class="theme-dark">
+  <header class="navbar">
+    <div class="navbar-left">
+      <a href="index.html" class="logo-text">BizForge</a>
+    </div>
+    <nav class="navbar-center">
+      <button class="tab-link active" data-tab="brand">Brand</button>
+      <button class="tab-link" data-tab="logo">Logo</button>
+      <button class="tab-link" data-tab="content">Content</button>
+      <button class="tab-link" data-tab="design">Design</button>
+      <button class="tab-link" data-tab="sentiment">Sentiment</button>
+      <button class="tab-link" data-tab="chat">Chat</button>
+    </nav>
+    <div class="navbar-right">
+      <button id="theme-toggle" class="theme-toggle">☾</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div class="container">
+      <!-- BRAND TAB -->
+      <section id="brand" class="tab-content active">
+        <div class="page-header">
+          <h1>Brand Names Generator</h1>
+          <p>Enter keywords and generate creative brand names.</p>
+        </div>
+        <div class="form-grid">
+          <label>
+            Keywords
+            <input id="brand-keywords" type="text" placeholder="e.g. smart, AI, creative" />
+          </label>
+          <label>
+            Industry
+            <input id="brand-industry" type="text" placeholder="e.g. fintech, healthtech" />
+          </label>
+          <label>
+            Tone
+            <select id="brand-tone">
+              <option value="playful">Playful</option>
+              <option value="premium">Premium</option>
+              <option value="bold">Bold</option>
+              <option value="minimal">Minimal</option>
+            </select>
+          </label>
+          <label>
+            Ideas count
+            <input id="brand-count" type="number" min="1" max="20" value="10" />
+          </label>
+        </div>
+        <button id="btn-generate-names" class="btn-primary">✨ Generate Brand Names</button>
+        <pre id="brand-results" class="result-box"></pre>
+      </section>
+
+      <!-- LOGO TAB -->
+      <section id="logo" class="tab-content">
+        <div class="page-header">
+          <h1>Logo Generator</h1>
+          <p>Generate logo concepts and SDXL prompts.</p>
+        </div>
+        <div class="form-grid">
+          <label>
+            Brand name
+            <input id="logo-brand-name" type="text" placeholder="e.g. BizForge" />
+          </label>
+          <label>
+            Industry
+            <input id="logo-industry" type="text" placeholder="e.g. AI branding" />
+          </label>
+          <label>
+            Keywords
+            <input id="logo-keywords" type="text" placeholder="e.g. futuristic, gradient, minimal" />
+          </label>
+          <label>
+            Style
+            <input id="logo-style" type="text" value="modern, minimal, vector, flat" />
+          </label>
+        </div>
+        <button id="btn-generate-logo" class="btn-primary">🎨 Generate Logo Prompt</button>
+        <pre id="logo-results" class="result-box"></pre>
+      </section>
+
+      <!-- CONTENT TAB -->
+      <section id="content" class="tab-content">
+        <div class="page-header">
+          <h1>Marketing Content</h1>
+          <p>Generate descriptions, posts, and ads.</p>
+        </div>
+        <div class="form-grid">
+          <label class="full-width">
+            Brand description
+            <textarea id="content-description" rows="4"
+              placeholder="Describe your brand, product, or campaign..."></textarea>
+          </label>
+          <label>
+            Content type
+            <select id="content-type">
+              <option value="description">Description</option>
+              <option value="social_post">Social Post</option>
+              <option value="ad_copy">Ad Copy</option>
+            </select>
+          </label>
+          <label>
+            Tone
+            <select id="content-tone">
+              <option value="friendly">Friendly</option>
+              <option value="professional">Professional</option>
+              <option value="bold">Bold</option>
+              <option value="playful">Playful</option>
+            </select>
+          </label>
+          <label>
+            Length
+            <select id="content-length">
+              <option value="short">Short</option>
+              <option value="medium" selected>Medium</option>
+              <option value="long">Long</option>
+            </select>
+          </label>
+        </div>
+        <button id="btn-generate-content" class="btn-primary">📝 Generate Content</button>
+        <pre id="content-results" class="result-box"></pre>
+      </section>
+
+      <!-- DESIGN TAB -->
+      <section id="design" class="tab-content">
+        <div class="page-header">
+          <h1>Design System</h1>
+          <p>Get color palettes and font suggestions.</p>
+        </div>
+        <div class="form-grid">
+          <label>
+            Tone
+            <input id="design-tone" type="text" placeholder="e.g. playful technology, premium fintech" />
+          </label>
+          <label>
+            Industry
+            <input id="design-industry" type="text" placeholder="e.g. SaaS, ecommerce" />
+          </label>
+        </div>
+        <button id="btn-design-system" class="btn-primary">🎨 Get Design System</button>
+        <div id="design-results" class="design-result">
+          <!-- Filled dynamically -->
+        </div>
+      </section>
+
+      <!-- SENTIMENT TAB -->
+      <section id="sentiment" class="tab-content">
+        <div class="page-header">
+          <h1>Review Analyzer</h1>
+          <p>Analyze and rewrite reviews in a professional tone.</p>
+        </div>
+        <label class="full-width">
+          Review text
+          <textarea id="sentiment-text" rows="4" placeholder="Paste a customer review here..."></textarea>
+        </label>
+        <button id="btn-analyze-review" class="btn-primary">🔍 Analyze &amp; Rewrite</button>
+        <pre id="sentiment-results" class="result-box"></pre>
+      </section>
+
+      <!-- CHAT TAB -->
+      <section id="chat" class="tab-content">
+        <div class="page-header">
+          <h1>Branding Chat</h1>
+          <p>Ask questions about branding and get AI guidance.</p>
+        </div>
+        <div id="chat-window" class="chat-window"></div>
+        <div class="chat-input-row">
+          <input id="chat-input" type="text" placeholder="Ask BizForge anything about your brand..." />
+          <button id="btn-chat-send" class="btn-primary">💬 Send</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 BizForge. All branding tools in one place.</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
+
