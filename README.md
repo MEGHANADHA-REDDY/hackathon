@@ -1,6 +1,6 @@
 ## BizForge – GenAI-Powered Branding Suite
 
-BizForge is a FastAPI + HTML/CSS/JS project that follows the architecture described in `Bizforge document.docx.pdf` (`file:///c%3A/codes/hackathon/Bizforge%20document.docx.pdf`).
+BizForge is a FastAPI + HTML/CSS/JS project that follows the architecture as mentioned
 It integrates:
 
 - Groq LLaMA‑3.3‑70B‑Versatile for fast text generation (names, descriptions, posts)
